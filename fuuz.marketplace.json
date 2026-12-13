@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "factory-pkg-ai-data-center",
+  "name": "Factory Sim AI Data Center Package",
+  "type": "app",
+  "tagline": "Part 2: devices, flows and a live dashboard in Fuuz for the AI data center (GB200 NVL72 pod) simulator (Part 1) of the Factory Simulation Suite.",
+  "categories": [
+    "Manufacturing"
+  ],
+  "hosting": {
+    "cloud": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim AI Data Center simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "onprem": {
+      "supported": true,
+      "minVersion": "2026.12.0",
+      "notes": "Needs Part 1, the Factory Sim AI Data Center simulator, and the suite's gateway paired as sims-gateway"
+    },
+    "edge": {
+      "supported": false,
+      "minVersion": "",
+      "notes": ""
+    }
+  },
+  "package": {
+    "path": "Plant Sim AI Data Center@1.1.3.fuuz"
+  },
+  "dependsOn": []
+}
