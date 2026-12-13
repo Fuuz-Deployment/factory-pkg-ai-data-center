@@ -11,14 +11,14 @@
       "alt": "Factory Sim AI Data Center Package: the Fuuz package for the AI data center (GB200 NVL72 pod) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the AI data center (GB200 NVL72 pod) simulator, which is Part 1 (the Factory Sim AI Data Center listing) and runs in Docker on your own computer. It adds 4 devices, 10 device subscriptions, 5 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the AI data center (GB200 NVL72 pod) simulator, which is Part 1 (the Factory Sim AI Data Center listing) and runs in Docker on your own computer. It adds 4 devices, 6 data flows and 1 screen, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: an AI pod: 4 liquid-cooled NVIDIA GB200 NVL72 racks, CDUs, CRAHs, UPS and PUE. Use it for data center power and cooling, where one failure shows everywhere.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "4 devices, 10 device subscriptions, 5 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "4 devices, 6 data flows and 1 screen, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim AI Data Center@1.1.3.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim AI Data Center@1.1.4.fuuz) into the same tenant.",
         "image": ""
       },
       {
